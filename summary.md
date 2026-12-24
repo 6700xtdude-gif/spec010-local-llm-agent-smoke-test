@@ -57,6 +57,7 @@ The following could influence arm-to-arm comparisons. They are recorded here, **
 - **Daily-driver thinking level:** `high`. Best rubric score, no quality gap vs xhigh, and xhigh costs **2.1× wall** (1,324.7 s vs 624.5–971.7 s) for thinner craft. Use `low` for quick lookups (41–43 turns, fastest at quality 18.5).
 - **Context config:** keep `deck-qwen4-obliterated-t2` at `126976` (restored, sanity `SANITY OK RESTORE`); leave `deck-qwen4-smart` at `98304` unless 0.1.66 gets a `--kv-grow`-class upgrade.
 - **Reddit posting:** nothing was posted. Recommended draft: **G** (= `OBL-T2-HIGH`), optionally blended with B's two lines above. Awaiting explicit go-ahead.
+- **Open item (Captain's idea, 2026-12-24):** keep the PLE / n-gram embedding tables resident on the HMS RAM disk across model swaps instead of re-streaming them — the two tables are different artifacts (Bi11 Q8_0 PLE from TheBi11iona1re's pack vs Swift's engram Q8_0 second shard from UkisAI's repo), so no cross-model sharing, but caching **both** (~42 GB) while evicting only trunks would save ~3 min per swap; the shared `mmproj` is already kept cached (`observed` in `Launch-HmsDeck.ps1`).
 
 ## 6. End State & Rollback
 
