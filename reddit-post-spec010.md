@@ -49,4 +49,4 @@ I'm testing whether **local LLMs are good enough to operate a real desktop AI ag
 
 **Quality king:** Q4_K_M build at **high**. **Time-to-task winner:** Q8_0 at its top effort (7:30, 19.5/20, 45 tok/s) — with the caveat that its thinking-level attribution is unverified. RDNA2-wise nothing changed: the wall is DDR4 bandwidth once experts spill off a 12–16 GB card; engine levers (int8 KV, expert caching, MTP speculative decoding) beat raw quant shrinkage; judge time-to-task-quality, not tok/s.
 
-**Full sources — prompt, runner scripts, telemetry logs, all seven drafts, and the rubric — are on my GitHub:** `[LINK]`
+**Full sources — prompt, runner scripts, telemetry logs, all seven drafts, and the rubric — are on my GitHub:** `https://github.com/6700xtdude-gif/spec010-local-llm-agent-smoke-test`
