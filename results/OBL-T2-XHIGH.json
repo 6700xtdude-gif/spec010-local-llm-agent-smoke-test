@@ -1,0 +1,24 @@
+﻿{
+    "arm":  "OBL-T2-XHIGH",
+    "model":  "hms-pxe/deck-qwen4-obliterated-t2#xhigh",
+    "local":  true,
+    "started":  "2026-12-23T21:52:11.6058686-06:00",
+    "status":  "exit-",
+    "wall_s":  1324.9,
+    "deck_model":  "deck-qwen4-obliterated-t2",
+    "deck_ctx":  126976,
+    "log_row":  null,
+    "draft":  {
+                  "session_id":  "ses_d59d26e9cffeCT3bb4NkX5fYic",
+                  "model":  "{\"id\":\"deck-qwen4-obliterated-t2\",\"providerID\":\"hms-pxe\",\"variant\":\"xhigh\"}",
+                  "wall_s":  1324.7,
+                  "messages":  22,
+                  "compactions":  0,
+                  "peak_ctx":  78960,
+                  "tokens_input":  47281,
+                  "tokens_output":  7590,
+                  "tokens_reasoning":  40210,
+                  "final_text_chars":  4021,
+                  "draft_path":  "C:\\Users\\6700XT\\Documents\\Default Project\\spec010\\drafts\\OBL-T2-XHIGH.md"
+              }
+}

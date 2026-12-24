@@ -1,0 +1,14 @@
+{
+  "_note": "SPEC-010 blinding key - labels map to matrix arms. Rubric totals in summary.md section 3. Open only after ranking the drafts in blinded_drafts.md.",
+  "_generated": "2026-12-23",
+  "labels": {
+    "A": { "arm": "OBL-T2-XHIGH", "model": "hms-pxe/deck-qwen4-obliterated-t2#xhigh", "score_20": 19.0 },
+    "B": { "arm": "Q8-XHIGH", "model": "hms-pxe/deck-qwen4-smart#xhigh", "score_20": 19.5 },
+    "C": { "arm": "OBL-T2-LOW", "model": "hms-pxe/deck-qwen4-obliterated-t2#low", "score_20": 18.5 },
+    "D": { "arm": "Q8-LOW", "model": "hms-pxe/deck-qwen4-smart#low", "score_20": 18.0 },
+    "E": { "arm": "DS-FREE", "model": "opencode/deepseek-v4.1-flash-free", "score_20": 18.5 },
+    "F": { "arm": "Q8-HIGH", "model": "hms-pxe/deck-qwen4-smart#high", "score_20": 18.5 },
+    "G": { "arm": "OBL-T2-HIGH", "model": "hms-pxe/deck-qwen4-obliterated-t2#high", "score_20": 20.0 }
+  },
+  "top_recommendation": "Draft G (OBL-T2-HIGH, 20/20); blend option: G + two lines from Draft B"
+}

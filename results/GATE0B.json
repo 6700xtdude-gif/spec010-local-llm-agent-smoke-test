@@ -1,0 +1,24 @@
+﻿{
+    "gate":  "GATE0B",
+    "attempts":  [
+                     {
+                         "ctx":  126976,
+                         "healthy":  true,
+                         "model":  "deck-qwen4-smart",
+                         "max_context":  126976,
+                         "expert_slots":  2006,
+                         "sanity":  "",
+                         "collapse":  false
+                     },
+                     {
+                         "ctx":  98304,
+                         "healthy":  true,
+                         "model":  "deck-qwen4-smart",
+                         "max_context":  98304,
+                         "expert_slots":  2117,
+                         "sanity":  "SANITY OK GATE0B"
+                     }
+                 ],
+    "final_ctx":  98304,
+    "status":  "ok"
+}

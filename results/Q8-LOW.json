@@ -1,0 +1,24 @@
+﻿{
+    "arm":  "Q8-LOW",
+    "model":  "hms-pxe/deck-qwen4-smart#low",
+    "local":  true,
+    "started":  "2026-12-23T22:25:53.9179353-06:00",
+    "status":  "exit-",
+    "wall_s":  179.8,
+    "deck_model":  "deck-qwen4-smart",
+    "deck_ctx":  98304,
+    "log_row":  null,
+    "draft":  {
+                  "session_id":  "ses_d59b395c7ffeVCbjDySkXwdNT0",
+                  "model":  "{\"id\":\"deck-qwen4-smart\",\"providerID\":\"hms-pxe\",\"variant\":\"low\"}",
+                  "wall_s":  179.5,
+                  "messages":  19,
+                  "compactions":  0,
+                  "peak_ctx":  26962,
+                  "tokens_input":  27234,
+                  "tokens_output":  4971,
+                  "tokens_reasoning":  0,
+                  "final_text_chars":  3273,
+                  "draft_path":  "C:\\Users\\6700XT\\Documents\\Default Project\\spec010\\drafts\\Q8-LOW.md"
+              }
+}

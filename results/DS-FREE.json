@@ -1,0 +1,24 @@
+﻿{
+    "arm":  "DS-FREE",
+    "model":  "opencode/deepseek-v4.1-flash-free",
+    "local":  false,
+    "started":  "2026-12-23T22:14:19.5039924-06:00",
+    "status":  "exit-",
+    "wall_s":  126.1,
+    "deck_model":  null,
+    "deck_ctx":  null,
+    "log_row":  null,
+    "draft":  {
+                  "session_id":  "ses_d59be33f0ffe0XBxzm4lC1yYvf",
+                  "model":  "{\"id\":\"deepseek-v4.1-flash-free\",\"providerID\":\"opencode\"}",
+                  "wall_s":  125.8,
+                  "messages":  19,
+                  "compactions":  0,
+                  "peak_ctx":  77412,
+                  "tokens_input":  67573,
+                  "tokens_output":  6088,
+                  "tokens_reasoning":  8047,
+                  "final_text_chars":  4318,
+                  "draft_path":  "C:\\Users\\6700XT\\Documents\\Default Project\\spec010\\drafts\\DS-FREE.md"
+              }
+}

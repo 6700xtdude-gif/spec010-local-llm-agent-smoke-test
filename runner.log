@@ -1,0 +1,70 @@
+﻿[2026-12-23 21:25:28] ############ SPEC-010 MATRIX RUN START ############
+[2026-12-23 21:25:28] Preflight deck health: {"status":"ok","max_context":126976,"model":"deck-qwen4-obliterated-t2","family":"qwen4","images":true,"api_key":false,"image_generation":false,"loaded":true,"service":"strata"}
+[2026-12-23 21:25:28] === ARM OBL-T2-LOW (hms-pxe/deck-qwen4-obliterated-t2#low) START ===
+[2026-12-23 21:25:28] ARM OBL-T2-LOW deck: deck-qwen4-obliterated-t2 ctx=126976
+[2026-12-23 21:25:30] ARM OBL-T2-LOW sanity: SANITY OK OBL-T2-LOW
+[2026-12-23 21:25:31] ARM OBL-T2-LOW -Mark done
+[2026-12-23 21:35:55] ARM OBL-T2-LOW CLI exited code 
+[2026-12-23 21:35:56] ARM OBL-T2-LOW telemetry logged; row: 
+[2026-12-23 21:35:56] ARM OBL-T2-LOW draft extracted: 5297 chars, comps=0, peak_ctx=57057
+[2026-12-23 21:35:56] === ARM OBL-T2-LOW DONE status=exit- wall=624.8s ===
+[2026-12-23 21:35:56] === ARM OBL-T2-HIGH (hms-pxe/deck-qwen4-obliterated-t2#high) START ===
+[2026-12-23 21:35:56] ARM OBL-T2-HIGH deck: deck-qwen4-obliterated-t2 ctx=126976
+[2026-12-23 21:35:58] ARM OBL-T2-HIGH sanity: SANITY OK OBL-T2-HIGH
+[2026-12-23 21:35:58] ARM OBL-T2-HIGH -Mark done
+[2026-12-23 21:52:10] ARM OBL-T2-HIGH CLI exited code 
+[2026-12-23 21:52:11] ARM OBL-T2-HIGH telemetry logged; row: 
+[2026-12-23 21:52:11] ARM OBL-T2-HIGH draft extracted: 5054 chars, comps=0, peak_ctx=64326
+[2026-12-23 21:52:11] === ARM OBL-T2-HIGH DONE status=exit- wall=971.9s ===
+[2026-12-23 21:52:11] === ARM OBL-T2-XHIGH (hms-pxe/deck-qwen4-obliterated-t2#xhigh) START ===
+[2026-12-23 21:52:11] ARM OBL-T2-XHIGH deck: deck-qwen4-obliterated-t2 ctx=126976
+[2026-12-23 21:52:13] ARM OBL-T2-XHIGH sanity: SANITY OK OBL-T2-XHIGH
+[2026-12-23 21:52:13] ARM OBL-T2-XHIGH -Mark done
+[2026-12-23 22:14:18] ARM OBL-T2-XHIGH CLI exited code 
+[2026-12-23 22:14:19] ARM OBL-T2-XHIGH telemetry logged; row: 
+[2026-12-23 22:14:19] ARM OBL-T2-XHIGH draft extracted: 4021 chars, comps=0, peak_ctx=78960
+[2026-12-23 22:14:19] === ARM OBL-T2-XHIGH DONE status=exit- wall=1324.9s ===
+[2026-12-23 22:14:19] === ARM DS-FREE (opencode/deepseek-v4.1-flash-free) START ===
+[2026-12-23 22:16:25] ARM DS-FREE CLI exited code 
+[2026-12-23 22:16:25] ARM DS-FREE draft extracted: 4318 chars, comps=0, peak_ctx=77412
+[2026-12-23 22:16:25] === ARM DS-FREE DONE status=exit- wall=126.1s ===
+[2026-12-23 22:16:25] === GATE 0B: swap HMS to deck-qwen4-smart ===
+[2026-12-23 22:16:25] GATE0B attempt ctx=126976 ...
+[2026-12-23 22:25:25] GATE0B ctx=126976 health model=deck-qwen4-smart ctx=126976 | launch tail: [Deck] Stream complete in 172.8s (111.6 MB/s) | [Deck] Cache HIT on HMS /tmp/models/mmproj-ukisai_Swift-Qwen4-35B-A3B-f16.gguf (899283680 B). | [Deck] Starting native PolyStrata Serve (model-level format + 1050 Ti CUDA vision) on HMS + tunnel 127.0.0.1:8080... |  | ============================================================ |   READY! OpenCode -> provider 'hms-pxe' (http://127.0.0.1:8080/v1) |   Model : deck-qwen4-smart  |  Engine : polystrata |   HUD   : http://127.0.0.1:8090/ | ============================================================ |  |  | 
+[2026-12-23 22:25:27] GATE0B ctx=126976 expert_slots=2006 sanity=
+[2026-12-23 22:25:27] GATE0B attempt ctx=98304 ...
+[2026-12-23 22:25:28] Set-PresetContext deck-qwen4-smart -> 98304 : context set: deck-qwen4-smart 98304
+
+[2026-12-23 22:25:28] Register-OpenCodeHms: [OpenCode] Backed up -> C:\Users\6700XT\.config\opencode\opencode.json.bak-20261223-222528 | [OpenCode] Updated C:\Users\6700XT\.config\opencode\opencode.json (3 shared presets -> http://127.0.0.1:8080/v1)
+[2026-12-23 22:25:52] GATE0B ctx=98304 health model=deck-qwen4-smart ctx=98304 | launch tail: [Deck] Cache HIT on HMS /tmp/models/ukisai_Swift-Qwen4-35B-A3B-Q8_0-00002-of-00002.gguf (20220957440 B). | [Deck] Cache HIT on HMS /tmp/models/mmproj-ukisai_Swift-Qwen4-35B-A3B-f16.gguf (899283680 B). | [Deck] Starting native PolyStrata Serve (model-level format + 1050 Ti CUDA vision) on HMS + tunnel 127.0.0.1:8080... |  | ============================================================ |   READY! OpenCode -> provider 'hms-pxe' (http://127.0.0.1:8080/v1) |   Model : deck-qwen4-smart  |  Engine : polystrata |   HUD   : http://127.0.0.1:8090/ | ============================================================ |  |  | 
+[2026-12-23 22:25:53] GATE0B ctx=98304 expert_slots=2117 sanity=SANITY OK GATE0B
+[2026-12-23 22:25:53] === GATE 0B DONE status=ok final_ctx=98304 ===
+[2026-12-23 22:25:53] === ARM Q8-LOW (hms-pxe/deck-qwen4-smart#low) START ===
+[2026-12-23 22:25:53] ARM Q8-LOW deck: deck-qwen4-smart ctx=98304
+[2026-12-23 22:25:54] ARM Q8-LOW sanity: SANITY OK Q8-LOW
+[2026-12-23 22:25:55] ARM Q8-LOW -Mark done
+[2026-12-23 22:28:55] ARM Q8-LOW CLI exited code 
+[2026-12-23 22:28:55] ARM Q8-LOW telemetry logged; row: 
+[2026-12-23 22:28:55] ARM Q8-LOW draft extracted: 3273 chars, comps=0, peak_ctx=26962
+[2026-12-23 22:28:55] === ARM Q8-LOW DONE status=exit- wall=179.8s ===
+[2026-12-23 22:28:55] === ARM Q8-HIGH (hms-pxe/deck-qwen4-smart#high) START ===
+[2026-12-23 22:28:55] ARM Q8-HIGH deck: deck-qwen4-smart ctx=98304
+[2026-12-23 22:28:57] ARM Q8-HIGH sanity: SANITY OK Q8-HIGH
+[2026-12-23 22:28:57] ARM Q8-HIGH -Mark done
+[2026-12-23 22:39:57] ARM Q8-HIGH CLI exited code 
+[2026-12-23 22:39:58] ARM Q8-HIGH telemetry logged; row: 
+[2026-12-23 22:39:58] ARM Q8-HIGH draft extracted: 3457 chars, comps=0, peak_ctx=55402
+[2026-12-23 22:39:58] === ARM Q8-HIGH DONE status=exit- wall=659.8s ===
+[2026-12-23 22:39:58] === ARM Q8-XHIGH (hms-pxe/deck-qwen4-smart#xhigh) START ===
+[2026-12-23 22:39:58] ARM Q8-XHIGH deck: deck-qwen4-smart ctx=98304
+[2026-12-23 22:39:59] ARM Q8-XHIGH sanity: SANITY OK Q8-XHIGH
+[2026-12-23 22:39:59] ARM Q8-XHIGH -Mark done
+[2026-12-23 22:47:29] ARM Q8-XHIGH CLI exited code 
+[2026-12-23 22:47:30] ARM Q8-XHIGH telemetry logged; row: 
+[2026-12-23 22:47:30] ARM Q8-XHIGH draft extracted: 5287 chars, comps=0, peak_ctx=50536
+[2026-12-23 22:47:30] === ARM Q8-XHIGH DONE status=exit- wall=450s ===
+[2026-12-23 22:47:30] === POST-MATRIX: restore daily driver deck-qwen4-obliterated-t2 ===
+[2026-12-23 22:56:09] RESTORE health: model=deck-qwen4-obliterated-t2 ctx=126976 loaded=True
+[2026-12-23 22:56:11] RESTORE Register sync: [OpenCode] Backed up -> C:\Users\6700XT\.config\opencode\opencode.json.bak-20261223-225611 | [OpenCode] Updated C:\Users\6700XT\.config\opencode\opencode.json (3 shared presets -> http://127.0.0.1:8080/v1)
+[2026-12-23 22:56:11] === RESTORE DONE status=ok ===
+[2026-12-23 22:56:11] ############ SPEC-010 MATRIX RUN END ############

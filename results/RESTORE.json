@@ -1,0 +1,16 @@
+﻿{
+    "gate":  "RESTORE",
+    "status":  "ok",
+    "health":  {
+                   "status":  "ok",
+                   "max_context":  126976,
+                   "model":  "deck-qwen4-obliterated-t2",
+                   "family":  "qwen4",
+                   "images":  true,
+                   "api_key":  false,
+                   "image_generation":  false,
+                   "loaded":  true,
+                   "service":  "strata"
+               },
+    "sanity":  "SANITY OK RESTORE"
+}

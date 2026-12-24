@@ -1,0 +1,24 @@
+﻿{
+    "arm":  "Q8-XHIGH",
+    "model":  "hms-pxe/deck-qwen4-smart#xhigh",
+    "local":  true,
+    "started":  "2026-12-23T22:39:58.1809047-06:00",
+    "status":  "exit-",
+    "wall_s":  450,
+    "deck_model":  "deck-qwen4-smart",
+    "deck_ctx":  98304,
+    "log_row":  null,
+    "draft":  {
+                  "session_id":  "ses_d59a6b344ffe7rCahIljFyOL10",
+                  "model":  "{\"id\":\"deck-qwen4-smart\",\"providerID\":\"hms-pxe\",\"variant\":\"xhigh\"}",
+                  "wall_s":  449.8,
+                  "messages":  14,
+                  "compactions":  0,
+                  "peak_ctx":  50536,
+                  "tokens_input":  50734,
+                  "tokens_output":  16002,
+                  "tokens_reasoning":  0,
+                  "final_text_chars":  5287,
+                  "draft_path":  "C:\\Users\\6700XT\\Documents\\Default Project\\spec010\\drafts\\Q8-XHIGH.md"
+              }
+}
