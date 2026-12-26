@@ -26,6 +26,8 @@ Seven fully autonomous agent runs: a local Qwen4-35B MoE (two quant builds, thre
 | `summary.md` | Full results, 20-point rubric audit, verdicts |
 | `reddit-post-spec010.md` | The reader-facing post this data backs |
 | `runner.log` | Runner-level timeline of the whole matrix |
+| `phase6-nvme-lowendlocalai-addendum.md` | 2026-12-25 follow-up: Phase-6 read-only NVMe `MODEL_VAULT` + Strata 0.1.93 `r/LowEndLocalAI` smoke tests (3 runs, winning prompt, raw draft & cloud audit) |
+| `phase6-turns/` | Per-turn `/metrics` tables for the 2026-12-25 Phase-6 runs |
 
 ## Caveats (in the data, on purpose)
 
